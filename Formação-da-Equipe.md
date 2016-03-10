@@ -1,4 +1,4 @@
-## Nome da Equipe
+### Nome da Equipe
 
 |Nome|Usuario|Função|
 |----|-----|------|
