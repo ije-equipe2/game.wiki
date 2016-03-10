@@ -6,7 +6,7 @@ Equipe
 
 |Nome|Usuario|Função|
 |----|-----|------|
-|Carlos Oliveira|[@chocoelho](github.com/chocoelho)|*A definir*|
-|Iago Rodrigues|[@makrau](github.com/makrau)|*A definir*|
-|Lucas Mattioli| [@mattioli](github.com/mattioli)|*A definir*|
-|Matheus Fernandes| [@msfernandes](github.com/msfernandes)|*A definir*|
+|Carlos Oliveira|[@chocoelho](http://github.com/chocoelho)|*A definir*|
+|Iago Rodrigues|[@makrau](http://github.com/makrau)|*A definir*|
+|Lucas Mattioli| [@mattioli](http://github.com/mattioli)|*A definir*|
+|Matheus Fernandes| [@msfernandes](http://github.com/msfernandes)|*A definir*|
