@@ -1,15 +1,23 @@
 ###Linguagens e Frameworks
 
-* linguagem de programação
-* compilador ou máquina virtual;
-* linguagem de script;
-* editor de texto;
-* depurador;
+* Linguagem de programação:
+  * C++
+* Compilador ou Máquina virtual:
+  * GCC
+* Linguagem de script:
+  * Python
+* Editor de texto:
+  * Vim
+  * Atom
+* Depurador:
+  * GDB
 
 ### Interfaces
 
-* API gráfica;
-* API de áudio;
-* API de rede (se o jogo utilizar rede);
-* APIs para manipulação de arquivos;
-* sistema operacional.
+* API gráfica:
+  * SDL
+* API de áudio:
+  * SDL Mixer
+* APIs para manipulação de arquivos:
+* Sistema operacional:
+  * GNU/Linux
