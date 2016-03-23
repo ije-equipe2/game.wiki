@@ -15,7 +15,7 @@
 ### Interfaces
 
 * API gráfica:
-  * SDL 2 e SDL2 Image
+  * SDL2 e SDL2 Image
 * API de áudio:
   * SDL2 Mixer
 * APIs para manipulação de arquivos:
