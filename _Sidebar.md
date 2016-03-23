@@ -1,5 +1,5 @@
 # **Preparação**
-  * [[Formação da Equipe]]
+  * [[Equipe]]
   * [[Ambiente de Desenvolvimento]]
   * [[Brainstorm]]
   * [[Cronograma]]
