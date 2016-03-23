@@ -1,11 +1,11 @@
 ###Linguagens e Frameworks
 
 * Linguagem de programação:
-  * C++
+  * C++ 11
 * Compilador ou Máquina virtual:
-  * GCC
+  * G++ 4.8
 * Linguagem de script:
-  * Python
+  * Lua
 * Editor de texto:
   * Vim
   * Atom
@@ -15,9 +15,9 @@
 ### Interfaces
 
 * API gráfica:
-  * SDL
+  * SDL 2 e SDL2 Image
 * API de áudio:
-  * SDL Mixer
+  * SDL2 Mixer
 * APIs para manipulação de arquivos:
 * Sistema operacional:
   * GNU/Linux
