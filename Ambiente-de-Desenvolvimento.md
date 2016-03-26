@@ -15,7 +15,7 @@
     * Por preferência dos desenvolvedores da equipe, Vim e Atom são os editores de textos a serem utilizados no desenvolvimento deste jogo. Outro ponto a destacar é que ambos são livres e têm grande quantidade de usuários, o que facilita o aprendizado e a troca de ideias de como utilizá-los da melhor maneira possível.
 * Depurador:
   * GDB
-    * O GDB (GNU Project Debugger) é um depurador que suporta linguages como C, C++, Pascal, Objective-C, etc. Além de ter uma boa documentação, membros da equipe já têm experiência prévia com o depurador, fazendo esses serem um dos motivos pela escolha do mesmo.
+    * O GDB (GNU Project Debugger) é um depurador que suporta linguages como C, C++, Pasca e Objective-C. Além de ter uma boa documentação, membros da equipe já têm experiência prévia com o depurador, fazendo esses serem uns dos motivos pela escolha do mesmo.
 
 ### Interfaces
 
