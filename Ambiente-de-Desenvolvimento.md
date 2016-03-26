@@ -22,7 +22,6 @@
 * API gráfica e de áudio:
   * SDL2, SDL2 Image e SDL2 Mixer
     * É uma biblioteca multiplataforma desenhada para prover acesso de baixo nível para áudio, _inputters_ e _hardware_ de gráficos. É utilizada em diversas _engines_ de jogos dada a sua poderosa e simples forma de trabalhar com componentes essenciais na criação de um jogo.
-* APIs para manipulação de arquivos:
 * Sistema operacional:
   * GNU/Linux
     * É o sistema operacional mais adorado pela maioria dos programadores e, não diferente, pelos desenvolvedores desta equipe. A facilidade e velocidade que a linha de comando proporciona, o suporte dado pela comunidade de desenvoldedores e o suporte para as mais diversas ferramentas de programação são uns dos muitos motivos que levam à escolha deste.
