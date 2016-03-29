@@ -1,6 +1,11 @@
 ***
 
 #### Carlos Oliveira ([@chocoelho](http://github.com/chocoelho)) - *Gerente*
+Graduando em Engenharia de _Software_. Possui breve experiência em desenvolvimento
+de jogos, participando de desenvolvimento de [_Space Wars_](http://spacewars.github.io/), contribuições em uma [engine](https://github.com/fgagamedev/ije)
+utilizada para desenvolvimento de jogos.
+
+Email: <carlospecter@gmail.com>
 
 ***
 
