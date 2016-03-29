@@ -5,7 +5,9 @@
 ***
 
 #### Iago Rodrigues ([@makrau](http://github.com/makrau)) - *Programador*
+Aluno de Engenharia de _Software_ da Universidade de Brasília - Faculdade Gama. Ainda não possuo experiência com desenvolvimento de jogos, mas o mundo dos jogos me interessa devido aos desafios que proporcionam.
 
+Email: <iago006@hotmail.com>
 ***
 
 #### Lucas Mattioli ([@mattioli](http://github.com/mattioli)) - *Programador*
