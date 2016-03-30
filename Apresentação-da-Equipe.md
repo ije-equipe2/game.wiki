@@ -16,7 +16,7 @@ Email: <iago006@hotmail.com>
 ***
 
 #### Lucas Mattioli ([@mattioli](http://github.com/mattioli)) - *Programador*
-Graduando de Engenharia de _Software_. Ainda não tive experiências com desenvolvimento de jogos, mas espero que a confecção deste projeto seja uma porta de entrada para o aprendizado nesta área.
+Graduando em Engenharia de _Software_. Ainda não tive experiências com desenvolvimento de jogos, mas espero que a confecção deste projeto seja uma porta de entrada para o aprendizado nesta área.
 
 E-mail: <lucas.mattioli@live.com>
 ***
