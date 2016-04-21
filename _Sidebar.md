@@ -11,6 +11,7 @@
 
 # [[Game Design Document]]
   * [[Technical Design Document]]
+  * [[Requisitos Tecnológicos]]
   * [[Front End]]
   * [[Telas]]
   * [[Low-Fi Sketches]]
