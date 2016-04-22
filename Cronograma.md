@@ -21,3 +21,34 @@
 |G002|Conceito do jogo|24/03|29/03|Carlos|G001|
 |G003|Documento de Apresentação da Equipe|12/03|23/03|Carlos|T000|
 |G004|Cronograma|30/03|26/04|Carlos|G002|
+|G005|Plano de Negócio|||Carlos||
+|G006|Low-Fi Sketches|||Carlos||
+|G007|Hi-Fi Sketches|||Carlos||
+|G008|Músicas|||Carlos||
+|G009|Efeitos Sonoros|||Carlos||
+|G010|Arte Definitiva|||Carlos||
+|G011|Instalador|||Carlos||
+|G012|Manual|||Carlos||
+|D001|Versão Inicial do Documento de Visão|||Matheus||
+|D002|Versão Final do Documento de Visão|||Matheus||
+|D003|Versão Inicial do GDD|||Matheus||
+|D004|GDD: Requisitos Tecnológicos|||Matheus||
+|D005|GDD: Front-End|||Matheus||
+|D006|GDD: Telas|||Matheus||
+|D007|Camera e HUD|||Matheus||
+|D008|Personagem Principal|||Matheus||
+|D009|Power Ups|||Matheus||
+|D010|Saúde|||Matheus||
+|D011|Sistema de Pontuação|||Matheus||
+|D012|Economia|||Matheus||
+|D013|Principais Personagens do Mundo do Jogo|||Matheus||
+|D014|Veículos|||Matheus||
+|D015|Progresso do Jogo|||Matheus||
+|D016|Visão Geral do Mundo do Jogo|||Matheus||
+|D017|Mecânicas Universais|||Matheus||
+|D018|Níveis|||Matheus||
+|D019|Inimigos|||Matheus||
+|D020|NPCs|||Matheus||
+|D021|Objetos Colecionáveis|||Matheus||
+|D022|Minigames|||Matheus||
+|D023|Músicas e Efeitos Sonoros|||Matheus||
