@@ -8,13 +8,13 @@
 |P004|Módulo de Vídeo|-|-|Lucas, Iago|P003|
 |P005|Images|-|-|Lucas, Iago|P004|
 |P006|Tela de Apresentação|-|-|Lucas, Iago|P005|
-|P007|Controles|-|-|Lucas, Iago|-|
-|P008|Animações|-|-|Lucas, Iago|-|
-|P009|Gameplay|-|-|Lucas, Iago|-|
-|P010|Textos|-|-|Lucas, Iago|-|
-|P011|Áudio|-|-|Lucas, Iago|-|
-|P012|Rede|-|-|Lucas, Iago|-|
-|P013|Primeira fase jogável|-|-|Lucas, Iago|-|
+|P007|Controles|-|-|Lucas, Iago|P003|
+|P008|Animações|-|-|Lucas, Iago|P007|
+|P009|Gameplay|-|-|Lucas, Iago|P008|
+|P010|Textos|-|-|Lucas, Iago|P009|
+|P011|Áudio|-|-|Lucas, Iago|P003|
+|P012|Rede(Multiplayer Local)|-|-|Lucas, Iago|P009|
+|P013|Primeira fase jogável|-|-|Lucas, Iago|P010, P011, P012|
 |P014|Versão Alfa|-|-|Lucas, Iago|P013|
 |P015|Versão Beta|-|-|Lucas, Iago|P015|
 |G001|Brainstorm|12/03|23/03|Carlos|T000|
@@ -29,12 +29,12 @@
 |G010|Arte Definitiva|-|-|Carlos|-|
 |G011|Instalador|-|-|Carlos|-|
 |G012|Manual|-|-|Carlos|-|
-|D001|Versão Inicial do Documento de Visão|-|-|Matheus|-|
-|D002|Versão Final do Documento de Visão|-|-|Matheus|-|
-|D003|Versão Inicial do GDD|-|-|Matheus|-|
-|D004|GDD: Requisitos Tecnológicos|-|-|Matheus|-|
-|D005|GDD: Front-End|-|-|Matheus|-|
-|D006|GDD: Telas|-|-|Matheus|-|
+|D001|Versão Inicial do Documento de Visão|-|-|Matheus|G002|
+|D002|Versão Final do Documento de Visão|-|-|Matheus|D001|
+|D003|Versão Inicial do GDD|-|-|Matheus|G002|
+|D004|GDD: Requisitos Tecnológicos|-|-|Matheus|D003|
+|D005|GDD: Front-End|-|-|Matheus|D003|
+|D006|GDD: Telas|-|-|Matheus|D006|
 |D007|Camera e HUD|-|-|Matheus|-|
 |D008|Personagem Principal|-|-|Matheus|-|
 |D009|Power Ups|-|-|Matheus|-|
