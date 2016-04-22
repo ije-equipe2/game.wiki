@@ -1,5 +1,3 @@
-# Conceito do Jogo
-
 O jogo a ser desenvolvido será no formato de arena, combinando
 elementos de magia e luta. Os participantes lutarão entre si
 pelo domínio das bases, e poderão utilizar de power ups e

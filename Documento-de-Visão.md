@@ -1,4 +1,3 @@
-## Documento de Visão
 ### Jogo Maneiro Que Todos Vão Amar: PvP Edition
 
 ### **Apresentação do Jogo**
