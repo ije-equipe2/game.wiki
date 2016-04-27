@@ -18,11 +18,11 @@
 
 |Função|Salário|Valor homem/hora|Quantidade|
 |------|:-----:|:--------------:|:--------:|
-|Programador|R$ 2.000,00|R$ 11,36|1|
 |Artista Gráfico|R$ 1.500,00|R$ 8,52|4|
+|Designer de Áudio|R$ 1332,50|R$ R$ 7,57|2|
 |Game Designer|R$ 1.200,00|R$ 6,81|1|
 |Produtor|R$ 2.500,00|R$ 14,20|1|
-|Designer de Áudio|R$ 1332,50|R$ R$ 7,57|2|
+|Programador|R$ 2.000,00|R$ 11,36|1|
 
 __Fonte__
 
