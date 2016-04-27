@@ -16,9 +16,17 @@
 
 ## Recursos humanos
 
-| Função | Custo homem/hora | 
+|Função|Salário|Valor homem/hora|
+|------|:-----:|:--------------:|
+|Programador|R$ 2.000,00|R$ 11,36|
+|Artista Gráfico|R$ 1.500,00|R$ 8,52|
+|Game Designer|R$ 1.200,00|R$ 6,81|
+|Produtor|R$ 2.500,00|R$ 14,20|
+|Designer de Áudio|R$ 1332,50|R$ R$ 7,57|
 
-__Fonte__: Catho - Guia das Profissões -> http://www.catho.com.br/profissoes/
+__Fonte__
+1. http://producaodejogos.com/fazendo-carreira-mundo-dos-jogos-digitais-o-guia-completo1de4/
+1. http://producaodejogos.com/fazendo-carreira-mundo-dos-jogos-digitais-o-guia-completo-24/
 
 # Preço estimado de venda
 
