@@ -17,9 +17,7 @@
 ### Recursos humanos
 
 |Função|Salário|Valor homem/hora|Quantidade|
-|------|:-----:|:--------------:|:-------o
-!
---:|
+|------|:-----:|:--------------:|:--------:|
 |Programador|R$ 2.000,00|R$ 11,36|1|
 |Artista Gráfico|R$ 1.500,00|R$ 8,52|4|
 |Game Designer|R$ 1.200,00|R$ 6,81|1|
