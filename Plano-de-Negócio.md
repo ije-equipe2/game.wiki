@@ -27,6 +27,7 @@
 |Designer de Áudio|R$ 1332,50|R$ R$ 7,57|2|
 
 __Fonte__
+
 1. http://producaodejogos.com/fazendo-carreira-mundo-dos-jogos-digitais-o-guia-completo1de4/
 1. http://producaodejogos.com/fazendo-carreira-mundo-dos-jogos-digitais-o-guia-completo-24/
 
