@@ -2,6 +2,9 @@
 
 ## Plataformas
 
+- Windows
+- GNU/Linux
+
 ## Público-alvo
 
 ## Estratégias de divulgação
@@ -13,6 +16,12 @@
 ## Número estimado de cópias a serem vendidas
 
 ## Custo em software, hardware, material de consumo e recursos humanos
+
+### Software
+
+### Hardware
+
+### Material de Consumo
 
 ### Recursos humanos
 
