@@ -1,4 +1,5 @@
 ### Triângulo de Prioridades
+[[images/priority_triangle.png]]
 
 ### Plataformas
 
@@ -8,6 +9,8 @@
 ### Público-alvo
 
 ### Estratégias de divulgação
+
+- Mídias Sociais
 
 ### Recursos disponíveis
 
