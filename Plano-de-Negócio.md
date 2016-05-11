@@ -19,7 +19,21 @@
 
 #### Software
 
+|Nome|Usuário|Valor licença|Quantidade|Custo total (Custo unitário x Quantidade)|
+|----|-------|:-----------:|:--------:|:---------:|
+|Vim|Desenvolvedor|R$ 0,00|1|R$ 0,00|
+|Atom|Desenvolvedor|R$ 0,00|1|R$ 0,00|
+|Musescore|Músico|R$ 0,00|2|R$ 0,00|
+|Mulab|Músico|R$ 0,00|2|R$ 0,00|
+|Sfxr|Músico|R$ 0,00|2|R$ 0,00|
+|Musagi|Músico|R$ 0,00|2|R$ 0,00|
+
+
 #### Hardware
+|Modelo|Custo unitário|Quantidade|Custo total (Custo unitário x Quantidade)|
+|------|:------------:|:--------:|:---------:|
+|Dell N4050 i3|R$ 1000,00|1|R$ 1000,00|
+|Dell N4050 i5|R$ 1500,00|1|R$ 1500,00|
 
 #### Material de Consumo
 
