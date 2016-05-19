@@ -14,9 +14,9 @@ As estratégias devem ser bem estudadas, já que cada classe possui característ
 
 Além da movimentação em todas as direções, os jogadores poderão, independentemente da classe escolhida, utilizar as seguintes habilidades:
 
-* Ataque de curto alcance
-* Ataque de ongo alcance
+* Ataque básico
+* Ataque pesado
 * Habilidade especial da classe
 * Bloqueio
 
-O jogo terá suporte a Joysticks de video games já consolidados, como PS4, por exemplo. Com o joystick, o jogador poderá utilizar tanto os direcionais quanto a alavanca para se movimentar e, no caso do PS4, os botões "triângulo", "quadrado", "bola" e "x" para utilizar as habilidades dos personagens.
+O jogo terá suporte a Joysticks de video games já consolidados, como PS4, por exemplo. Com o joystick, o jogador poderá utilizar os direcionais para se movimentar.
