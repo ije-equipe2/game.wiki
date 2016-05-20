@@ -24,8 +24,9 @@
 
 |Nome|Usuário|Valor licença|Quantidade|Custo total (Custo unitário x Quantidade)|
 |----|-------|:-----------:|:--------:|:---------:|
-|Vim|Desenvolvedor|R$ 0,00|1|R$ 0,00|
-|Atom|Desenvolvedor|R$ 0,00|1|R$ 0,00|
+|Vim|Desenvolvedor|R$ 0,00|3|R$ 0,00|
+|Valgrind|Desenvolvedor|R$ 0,00|3|R$ 0,00|
+|GCC|Desenvolvedor|R$ 0,00|3|R$ 0,00|
 |Musescore|Músico|R$ 0,00|2|R$ 0,00|
 |Mulab|Músico|R$ 0,00|2|R$ 0,00|
 |Sfxr|Músico|R$ 0,00|2|R$ 0,00|
@@ -45,7 +46,7 @@
 |Função|Salário|Valor homem/hora|Quantidade|
 |------|:-----:|:--------------:|:--------:|
 |Artista Gráfico|R$ 1.500,00|R$ 8,52|4|
-|Designer de Áudio|R$ 1332,50|R$ R$ 7,57|2|
+|Designer de Áudio|R$ 1332,50|R$ 7,57|2|
 |Game Designer|R$ 1.200,00|R$ 6,81|1|
 |Produtor|R$ 2.500,00|R$ 14,20|1|
 |Programador|R$ 2.000,00|R$ 11,36|1|
