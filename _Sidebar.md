@@ -9,13 +9,15 @@
   * [[Documento de Visão]]
   * [[Plano de Negócio]]
 
+# **Construção**
+  * [[LowFi Sketches]]
+  * [[HiFi Sketches]]
+
 # [[Game Design Document]]
   * [[Technical Design Document]]
   * [[Requisitos Tecnológicos]]
   * [[Front End]]
   * [[Telas]]
-  * [[Low-Fi Sketches]]
-  * [[Hi-Fi Sketches]]
   * [[Camera e HUD]]
   * [[Power Ups]]
   * [[Saúde]]
