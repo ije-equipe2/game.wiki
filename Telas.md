@@ -12,4 +12,4 @@ O jogo não possui tela de attract mode, ou tela de configuração até o instan
 
 * Tela Inicial
 
-![Tela Inicial] (https://uploaddeimagens.com.br/imagens/titlecard-png)
+![Tela Inicial] (https://uploaddeimagens.com.br/images/000/656/860/full/Titlecard.png?1467646960)
