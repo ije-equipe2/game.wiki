@@ -1,13 +1,19 @@
 ### Deadly Wish
 
+![] (https://uploaddeimagens.com.br/images/000/656/860/full/Titlecard.png?1467646960)
+
 ### **Apresentação do Jogo**
 
 O _Deadly Wish_ um jogo do estilo Battle Arena, PvP (Jogador contra Jogador) em multiplayer local, onde cada jogador irá escolher uma classe de personagem, e entrar na arena com ele. Lá, seu objetivo será derrotar seus oponentes para se fortalecer e por fim destruir as bases de cada um, para que eles nunca mais retornem.
 
 Ele possui uma ambientação ao estilo fantasia medieval, com classes como soldados com espadas, guerreiros em armaduras pesadas, magos com cajados e ladinos com suas facas e agilidade. Cada classe dessa possui uma vantagem, e fica a critério do jogador utilizar essas vantagens de acordo com sua estratégia.
 
+![] (https://uploaddeimagens.com.br/images/000/656/888/thumb/iamgens.png?1467649657)
+
 No jogo, cada jogador terá um castelo que será sua base, onde ele irá continuar renascendo enquanto ela existir. Para que ele possa sair vitorioso da batalha, ele deverá derrotar seus inimigos de uma vez por todas, isto é, destruindo seus castelos. Contudo, os castelos não caem fácil, por isso ele deve matar seus oponentes para se fortalecer até que seja capaz de finalmente destruir seus castelos.
 O campo da arena é um espaço aberto, sem obstáculos, onde os jogadores poderão andar livremente, e tela fixa.
+
+![] ()
 
 ### **Principais Características**
 
@@ -24,15 +30,15 @@ O jogo se baseia em partidas que são constituidas de um grande PvP dentro de um
 * Conjurador: Um mago com poderes incríveis! Não usa armadura, e sim uma túnica e sua arma é um cajado de onde ele canaliza forças para lançar suas magias. Sua principal característica é a sua inteligência (INT) o que torna suas habilidades especiais mais efetivas.
 * Soldado: Um guerreiro dotado de armadura média, uma espada de uma mão e treinamento para batalhas. Ele possui uma grande força (STR) tornando seus ataques básicos mais efetivos.
 
+![] (https://uploaddeimagens.com.br/images/000/656/883/thumb/CharacterPortraits.png?1467649311)
+
 Assim sendo, os jogadores poderão escolher uma dentre essas 4 classes para utilizar dentro da arena, de acordo com sua estratégia e afinidade. Uma mesma classe pode ser escolhida mais de uma vez. Contudo, independente da classe que escolham, eles não serão capazes de derrubar facilmente o castelo de seus oponentes. Para isso eles deverão se fortalecer, e eles conseguem isso eliminando seus inimigos.
 
 Cada vez que um jogador é derrotado, ele deverá esperar um certo tempo para poder nascer de novo e voltar para batalha. Contudo, quando ele morre ele deixa cair um _power up_, isto é, um item que serve para fortalecer  o personagem. O _power up_ é relacionado a algum dos atributos bases, isto é, existem 4 _power ups_, um para cada atributo. A classe dropa (deixa cair) o power up referente ao seu atributo principal.
 
-Assim sendo, os jogadores deverão matar os outros para conseguirem power ups para fortalecer seus atributos básicos e assim se tornarem fortes o suficiente para derrubar o castelo. Contudo, existe limites para o quão fortes eles podem ficar. O limite é de 1.5x a quantidade inicial do atributo em sua classe principal, mas se este for o atributo principal da classe, ele pode aumetar ele em até 2x. A seguir temos um exemplo para ilustrar:
+![] (https://uploaddeimagens.com.br/images/000/656/890/thumb/Icons.png?1467649702)
 
-Se o Pesadão começa com 200 pontos de vida, e todos os outros começam só com 100, eles poderão aumentar seus pontos de vida coletando power ups em apenas 1.5x a vida inicial do pesadão, isto é 1.5 x 200, ou seja 300 pontos de vida. Contudo, o pesadão poderá aumentar sua vida coletando power ups em até 2x sua pontuação, isto é , ele poderá ficar com 2x 200, ou seja, 400 pontos de vida no máximo, pois este é o atributo principal de sua classe. Assim, mesmo que todos cheguem no máximo em todos os atributos, cada classe ainda será a melhor em seu atributo original.
-
-Quando um jogador é derrotado e deixa cair um power up, ele não necessariamente irá para quem o matou. O power up ficará próximo de onde o jogador morreu e qualquer um pode pegá-lo, tornando possível a estratégia de deixarem as pessoas se matando e apenas aproveitar para pegar os power ups no final.
+Assim sendo, os jogadores deverão matar os outros para conseguirem power ups para fortalecer seus atributos básicos e assim se tornarem fortes o suficiente para derrubar o castelo.
 
 ### **Público e Plataformas-alvo**
 
