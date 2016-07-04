@@ -13,3 +13,7 @@ O jogo não possui tela de attract mode, ou tela de configuração até o instan
 * Tela Inicial
 
 ![Tela Inicial] (https://uploaddeimagens.com.br/images/000/656/860/full/Titlecard.png?1467646960)
+
+* Tela de Seleção de Personagens
+
+![Tela de Seleção] (https://s32.postimg.org/oac3bolv9/13599027_1041013442651894_1116881524_n.jpg)
