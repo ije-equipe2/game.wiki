@@ -8,7 +8,7 @@ O _Deadly Wish_ um jogo do estilo Battle Arena, PvP (Jogador contra Jogador) em 
 
 Ele possui uma ambientação ao estilo fantasia medieval, com classes como soldados com espadas, guerreiros em armaduras pesadas, magos com cajados e ladinos com suas facas e agilidade. Cada classe dessa possui uma vantagem, e fica a critério do jogador utilizar essas vantagens de acordo com sua estratégia.
 
-![] (https://uploaddeimagens.com.br/images/000/656/888/thumb/iamgens.png?1467649657)
+![] (https://s32.postimg.org/f2ih8izw5/iamgens.png)
 
 No jogo, cada jogador terá um castelo que será sua base, onde ele irá continuar renascendo enquanto ela existir. Para que ele possa sair vitorioso da batalha, ele deverá derrotar seus inimigos de uma vez por todas, isto é, destruindo seus castelos. Contudo, os castelos não caem fácil, por isso ele deve matar seus oponentes para se fortalecer até que seja capaz de finalmente destruir seus castelos.
 O campo da arena é um espaço aberto, sem obstáculos, onde os jogadores poderão andar livremente, e tela fixa.
