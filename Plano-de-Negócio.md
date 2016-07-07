@@ -8,15 +8,23 @@
 
 ### Público-alvo
 
+Fãs de jogos Pixel Art e Battle Arena
+
 ### Estratégias de divulgação
 
-- Mídias Sociais
+Facebook, Steam Greenlight.
 
 ### Recursos disponíveis
 
+Nenhum
+
 ### Lucro esperado
 
+Nenhum
+
 ### Número estimado de cópias a serem vendidas
+
+Jogo será gratuito
 
 ### Custo em software, hardware, material de consumo e recursos humanos
 
@@ -39,8 +47,6 @@
 |Dell N4050 i3|R$ 1000,00|1|R$ 1000,00|
 |Dell N4050 i5|R$ 1500,00|1|R$ 1500,00|
 
-#### Material de Consumo
-
 #### Recursos humanos
 
 |Função|Salário|Valor homem/hora|Quantidade|
@@ -58,4 +64,7 @@ __Fonte__
 
 ### Preço estimado de venda
 
+O Jogo será gratuito
+
 ### Projeção do número cópias a serem vendidas para recuperar o investimento e para se obter o lucro esperado
+Nenhuma
