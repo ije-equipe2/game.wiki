@@ -6,6 +6,7 @@
 
 Tabela de Revisão
 
+|-----|-----|------|
 | Data | Versão | Autor |
 | 17/04/2016 | 1.0 | Matheus Fernandes |
 | 07/07/2016 | 2.0 | Iago Rodrigues |
